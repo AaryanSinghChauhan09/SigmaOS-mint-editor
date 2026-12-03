@@ -1,6 +1,6 @@
 # SigmaOS-mint-editor
 
-Text Editor for SigmaOS inspired by Linux Mint
+Text Editor for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** text_editor
