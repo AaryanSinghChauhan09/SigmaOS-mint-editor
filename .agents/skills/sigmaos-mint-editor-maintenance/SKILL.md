@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mint-editor-maintenance
-description: Maintain SigmaOS-mint-editor (system): Text Editor for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-mint-editor (system): Text Editor for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-mint-editor Maintenance & Parity Skill
