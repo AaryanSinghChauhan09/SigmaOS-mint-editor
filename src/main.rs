@@ -1,9 +1,11 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! mint-editor — multicall CLI over system backend(s).
 use std::env;
 use std::ffi::OsString;
 use std::process::ExitCode;
 
-const B0: &[&str] = &["xed", "pluma", "mousepad", "xed"];
+const B0: &[&str] = &["xed", "pluma", "mousepad"];
 const MAP: &[(&str, &[&str])] = &[("*", B0)];
 
 fn try_run(backends: &[&str], args: &[OsString]) -> ExitCode {
