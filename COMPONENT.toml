@@ -3,7 +3,7 @@ name = "SigmaOS-mint-editor"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Text Editor for SigmaOS SigmaOS-native component"
+description = "mint-editor — multicall CLI over system backend(s)"
 upstream = []
 
 [contract]
