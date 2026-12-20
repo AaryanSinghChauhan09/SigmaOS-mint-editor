@@ -1,6 +1,6 @@
 # SigmaOS-mint-editor
 
-Text Editor for SigmaOS SigmaOS-native component
+mint-editor — multicall CLI over system backend(s).
 
 ## Overview
 
