@@ -4,7 +4,7 @@ mint-editor — multicall CLI over system backend(s).
 
 ## Overview
 
-`SigmaOS-mint-editor` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mint-editor` — mint-editor — multicall CLI over system backend(s). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
