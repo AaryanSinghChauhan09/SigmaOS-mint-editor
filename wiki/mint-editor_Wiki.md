@@ -6,7 +6,7 @@ mint-editor — multicall CLI over system backend(s)
 
 SigmaOS-mint-editor is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `sigmaos-mint-editor`
 
 **Depends on:** `SigmaOS-system`
 
