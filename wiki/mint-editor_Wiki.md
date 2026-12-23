@@ -1,6 +1,6 @@
 # SigmaOS-mint-editor Component Wiki
 
-mint-editor — multicall CLI over system backend(s)
+Multicall CLI over system backend(s)
 
 ## Overview
 

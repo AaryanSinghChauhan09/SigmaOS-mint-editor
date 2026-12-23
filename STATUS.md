@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** mint-editor — multicall CLI over system backend(s)
+- **Description:** Multicall CLI over system backend(s)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-mint-editor` · Version `0.1.0` · Kind `-mint-editor` · Category `sigmaos`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

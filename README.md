@@ -1,6 +1,6 @@
 # SigmaOS-mint-editor
 
-- **Description:** mint-editor — multicall CLI over system backend(s)
+- **Description:** Multicall CLI over system backend(s)
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~358 non-empty LOC
 - **Tests:** `tests/` present
