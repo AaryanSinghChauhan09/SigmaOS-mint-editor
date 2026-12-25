@@ -6,6 +6,8 @@ use std::process::{Command, ExitStatus};
 
 /// Text editor settings, syntax schemes, language detection.
 pub mod editor;
+/// Desktop sticky notes persistence and grouping (`sticky` parity).
+pub mod notes;
 
 /// Locate a backend binary on PATH or in sbin dirs.
 pub fn find_backend(name: &str) -> Option<String> {
