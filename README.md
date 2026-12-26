@@ -2,7 +2,7 @@
 
 - **Description:** Multicall CLI over system backend(s)
 - **Language:** rust · **Maturity:** Implemented
-- **Implementation:** Rust crate — 3 source file(s), ~358 non-empty LOC
+- **Implementation:** Rust crate — 4 source file(s), ~506 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-mint-editor`
 - **Depends on:** `SigmaOS-system`
@@ -61,7 +61,3 @@ rather than hand-editing._
 - [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
 - [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
 - [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
-
-## Depends on
-
-- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system) — Base system orchestration, process supervision, and resource management
